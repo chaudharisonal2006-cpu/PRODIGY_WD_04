@@ -1,0 +1,166 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background:#FFF8F2;   /* Cream background */
+    color:#3A3A3A;
+    line-height:1.6;
+}
+
+/* HEADER */
+header{
+    position:fixed;
+    width:100%;
+    background:#FFFFFF;
+    padding:15px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 2px 12px rgba(0,0,0,0.05);
+    z-index:1000;
+}
+
+.logo{
+    color:#E89F71;   /* Peach accent */
+    font-weight:bold;
+}
+
+nav{
+    display:flex;
+    gap:20px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#3A3A3A;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#E89F71;
+}
+
+/* SECTIONS */
+section{
+    padding:100px 8%;
+}
+
+/* HOME */
+.home{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    min-height:100vh;
+}
+
+.home span{
+    color:#E89F71;
+}
+
+.typing{
+    margin-top:10px;
+    font-size:18px;
+    color:#666;
+}
+
+.btn{
+    margin-top:20px;
+    padding:10px 25px;
+    border:none;
+    border-radius:25px;
+    background:#E89F71;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#D9845B;
+}
+
+/* SKILLS */
+.skill-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-top:20px;
+}
+
+.skill{
+    background:#F3D5C0;  /* Soft peach */
+    padding:8px 16px;
+    border-radius:20px;
+    font-size:14px;
+    transition:0.3s;
+}
+
+.skill:hover{
+    background:#E89F71;
+    color:white;
+}
+
+/* PROJECT & ACHIEVEMENT CARDS */
+.card{
+    background:#FFFFFF;
+    padding:20px;
+    margin:15px 0;
+    border-radius:14px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.05);
+    transition:0.3s ease;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+.highlight{
+    border-left:5px solid #E89F71;
+}
+
+/* CONTACT */
+#contact p{
+    margin-top:8px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#FFFFFF;
+    margin-top:50px;
+    font-size:14px;
+    color:#777;
+}
+
+/* RESPONSIVE DESIGN */
+@media(max-width:768px){
+
+    nav{
+        flex-wrap:wrap;
+        gap:10px;
+        justify-content:center;
+    }
+
+    section{
+        padding:80px 6%;
+    }
+
+    .home h1{
+        font-size:24px;
+    }
+
+    .typing{
+        font-size:14px;
+    }
+
+    .skill{
+        font-size:12px;
+    }
+}
